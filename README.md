@@ -24,6 +24,5 @@ My goal is to use SQL in DBeaver on `pets-data.db` to answer the question: *How 
 - **Anything Surprising:** * People love to name their dogs after food, biscuit, cookie, and candy were some of the most common names, as well as danger. General surgeries costs vary widely as well. Intestinal Anas cost $775 which is $462.47 above the $312.53 average, while Tail Dock Amputation is $250, $62.53 below the average. *
 - **Answering My Question:** * Joining the `pets`, `procedures_history`, and `procedures_details` turned the Ids and subcodes into the clear names of the procedures, costs, and averages so i could clearly see whihc ones cost the most.*
 
-## Credits & AI Use
-- Course instructions from **Final Project: Analyzing Data with SQL** (TEDA 1021).
+## AI Use
 - I used AI (Gemini) to help organize and finalize this README and SQL queries.
